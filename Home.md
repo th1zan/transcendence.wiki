@@ -12,6 +12,7 @@
 - Mélanie : 18.01.2025 (+ ~40 days from Inception and 3 freezes left)
 - Arnaud 31.03.2024 (? freezes left)
 - Thibault: 03.3.2025 (2 freezes left)
+
 ![[Organisation_transcend.excalidraw.svg]]
 
 # Meetings
