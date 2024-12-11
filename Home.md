@@ -1,5 +1,5 @@
 # Team
-- Janetta [github](https://github.com/jannettas "https://github.com/jannettas") [42](https://profile.intra.42.fr/users/zsoltani)
+- Jannetta [github](https://github.com/jannettas "https://github.com/jannettas") [42](https://profile.intra.42.fr/users/zsoltani)
 - Maria [github](https://github.com/maria-esther0//) [42](https://profile.intra.42.fr/users/mvillarr)
 - Mélanie [github](https://github.com/melanieyanez "https://github.com/melanieyanez") [42](https://profile.intra.42.fr/users/myanez-p)
 - Arnaud [github](https://github.com/ShinIkaris "https://github.com/ShinIkaris") [42](https://profile.intra.42.fr/users/aherman)
@@ -7,7 +7,7 @@
 
 # Blackholes
 
-- Janetta : 26.3.2025 (2 freezes left)
+- Jannetta : 26.3.2025 (2 freezes left)
 - Maria : 03.3.2025 (0 freezes left)
 - Mélanie : 18.01.2025 (+ ~40 days from Inception and 3 freezes left)
 - Arnaud 31.03.2024 (? freezes left)
