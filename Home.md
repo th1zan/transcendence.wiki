@@ -17,7 +17,7 @@
 # Meetings
 
 - 17.12.2024:
-	- [Choix des modules](https://docs.google.com/spreadsheets/d/1wkyse928wcDQ-JB9RtSdIphu6A4kANm_1HhMxhcqTxw/edit?gid=0#gid=0)
+	- [Choix des modules: Google spreadsheet](https://docs.google.com/spreadsheets/d/1wkyse928wcDQ-JB9RtSdIphu6A4kANm_1HhMxhcqTxw/edit?gid=0#gid=0)
 	- Meeting: le lundi ? chaque semaine ? plus ou moins souvent ?
 	- Qui aime travailler comment (à l'école/home, seul/en équipe)
 	- Planning : on vise quelle date de fin de projet?
