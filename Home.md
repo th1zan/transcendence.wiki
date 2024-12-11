@@ -13,7 +13,7 @@
 - Arnaud 31.03.2024 (? freezes left)
 - Thibault: 03.3.2025 (2 freezes left)
 
-![[Organisation_transcend.excalidraw.svg]]
+[[Organisation_transcend.excalidraw.svg]]
 
 # Meetings
 
