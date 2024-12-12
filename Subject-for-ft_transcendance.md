@@ -1,3 +1,24 @@
+- [Ressource:](#ressource)
+- [Essential Points](#essential-points)
+- [Mandatory part](#mandatory-part)
+- [III.1 Overview](#iii1-overview)
+- [III.2 Minimal technical requirement](#iii2-minimal-technical-requirement)
+- [III.3 Game](#iii3-game)
+- [III.4 Security concerns](#iii4-security-concerns)
+- [Modules](#modules)
+- [IV.1 Overview](#iv1-overview)
+- [IV.2 Web](#iv2-web)
+- [IV.3 User Management](#iv3-user-management)
+- [IV.4 Gameplay and user experience](#iv4-gameplay-and-user-experience)
+- [IV.5 AI-Algo](#iv5-ai-algo)
+- [IV.6 Cybersecurity](#iv6-cybersecurity)
+- [IV.7 Devops](#iv7-devops)
+- [IV.8 Gaming](#iv8-gaming)
+- [IV.9 Graphics](#iv9-graphics)
+- [IV.10 Accessibility](#iv10-accessibility)
+- [IV.11 Server-Side Pong](#iv11-server-side-pong)
+- [Bonus part](#bonus-part)
+- [Submission and peer-evaluation](#submission-and-peer-evaluation)
 
 # Ressource:
 - [[transcendence_en.subject.pdf]]
@@ -109,50 +130,50 @@ To attain 100% project completion, a minimum of **7 major modules is required**.
 > - During the evaluation, the team will justify any usage of library or tool that is not explicitly approved by the subject.
 > - During the evaluation, the evaluator will take her/his responsibility and define if the usage of a specific library or tool is legit (and allowed) or almost solving an entire feature or module (and prohibited). 
 
-> [!Info]
+> [!NOTE]
 > Two Minor Modules are equivalent to one Major Module.
 
 ## IV.1 Overview
 
 - [IV.2 Web](#iv2-web)
-		- [Major module: Use a Framework as backend.](#major-module-use-a-framework-as-backend)
-		- [Minor module: Use a front-end framework or toolkit.](#minor-module-use-a-front-end-framework-or-toolkit)
-		- [Minor module: Use a database for the backend -and more.](#minor-module-use-a-database-for-the-backend--and-more)
-		- [Major module: Store the score of a tournament in the Blockchain.](#major-module-store-the-score-of-a-tournament-in-the-blockchain)
+- [Major module: Use a Framework as backend.](#major-module-use-a-framework-as-backend)
+- [Minor module: Use a front-end framework or toolkit.](#minor-module-use-a-front-end-framework-or-toolkit)
+- [Minor module: Use a database for the backend -and more.](#minor-module-use-a-database-for-the-backend--and-more)
+- [Major module: Store the score of a tournament in the Blockchain.](#major-module-store-the-score-of-a-tournament-in-the-blockchain)
 - [IV.3 User Management](#iv3-user-management)
-		- [Major module: Standard user management, authentication, users across tournaments.](#major-module-standard-user-management-authentication-users-across-tournaments)
-		- [Major module: Implementing a remote authentication.](#major-module-implementing-a-remote-authentication)
+- [Major module: Standard user management, authentication, users across tournaments.](#major-module-standard-user-management-authentication-users-across-tournaments)
+- [Major module: Implementing a remote authentication.](#major-module-implementing-a-remote-authentication)
 - [IV.4 Gameplay and user experience](#iv4-gameplay-and-user-experience)
-		- [Major module: Remote players](#major-module-remote-players)
-		- [Major module: Multiple players](#major-module-multiple-players)
-		- [Major module: Add Another Game with User History and Matchmaking.](#major-module-add-another-game-with-user-history-and-matchmaking)
-		- [Minor module: Game Customization Options.](#minor-module-game-customization-options)
-		- [Major module: Live Chat.](#major-module-live-chat)
+- [Major module: Remote players](#major-module-remote-players)
+- [Major module: Multiple players](#major-module-multiple-players)
+- [Major module: Add Another Game with User History and Matchmaking.](#major-module-add-another-game-with-user-history-and-matchmaking)
+- [Minor module: Game Customization Options.](#minor-module-game-customization-options)
+- [Major module: Live Chat.](#major-module-live-chat)
 - [IV.5 AI-Algo](#iv5-ai-algo)
-		- [Major module: Introduce an AI Opponent.](#major-module-introduce-an-ai-opponent)
-		- [Minor module: User and Game Stats Dashboards.](#minor-module-user-and-game-stats-dashboards)
-- [IV.6 Cybersecurity](#-iv6-cybersecurity)
-		- [Major module: Implement WAF/ModSecurity with Hardened Configuration and HashiCorp Vault for Secrets Management.](#major-module-implement-wafmodsecurity-with-hardened-configuration-and-hashicorp-vault-for-secrets-management)
-		- [Minor module: GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.](#minor-module-gdpr-compliance-options-with-user-anonymization-local-data-management-and-account-deletion)
-		- [Major module: Implement Two-Factor Authentication (2FA) and JWT.](#major-module-implement-two-factor-authentication-2fa-and-jwt)
+- [Major module: Introduce an AI Opponent.](#major-module-introduce-an-ai-opponent)
+- [Minor module: User and Game Stats Dashboards.](#minor-module-user-and-game-stats-dashboards)
+- [IV.6 Cybersecurity](#iv6-cybersecurity)
+- [Major module: Implement WAF/ModSecurity with Hardened Configuration and HashiCorp Vault for Secrets Management.](#major-module-implement-wafmodsecurity-with-hardened-configuration-and-hashicorp-vault-for-secrets-management)
+- [Minor module: GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.](#minor-module-gdpr-compliance-options-with-user-anonymization-local-data-management-and-account-deletion)
+- [Major module: Implement Two-Factor Authentication (2FA) and JWT.](#major-module-implement-two-factor-authentication-2fa-and-jwt)
 - [IV.7 Devops](#iv7-devops)
-		- [Major module: Infrastructure Setup with ELK (Elasticsearch, Logstash, Kibana) for Log Management.](#major-module-infrastructure-setup-with-elk-elasticsearch-logstash-kibana-for-log-management)
-		- [Minor module: Monitoring system.](#minor-module-monitoring-system)
-		- [Major module: Designing the Backend as Microservices.](#major-module-designing-the-backend-as-microservices)
+- [Major module: Infrastructure Setup with ELK (Elasticsearch, Logstash, Kibana) for Log Management.](#major-module-infrastructure-setup-with-elk-elasticsearch-logstash-kibana-for-log-management)
+- [Minor module: Monitoring system.](#minor-module-monitoring-system)
+- [Major module: Designing the Backend as Microservices.](#major-module-designing-the-backend-as-microservices)
 - [IV.8 Gaming](#iv8-gaming)
-		- [Major module: Add Another Game with User History and Matchmaking.](#major-module-add-another-game-with-user-history-and-matchmaking)
-		- [Minor module: Game Customization Options.](#minor-module-game-customization-options)
+- [Major module: Add Another Game with User History and Matchmaking.](#major-module-add-another-game-with-user-history-and-matchmaking)
+- [Minor module: Game Customization Options.](#minor-module-game-customization-options)
 - [IV.9 Graphics](#iv9-graphics)
-		- [Major module: Implementing Advanced 3D Techniques](#major-module-implementing-advanced-3d-techniques)
+- [Major module: Implementing Advanced 3D Techniques](#major-module-implementing-advanced-3d-techniques)
 - [IV.10 Accessibility](#iv10-accessibility)
-		- [Minor module: Support on all devices.](#minor-module-support-on-all-devices)
-		- [Minor module: Expanding Browser Compatibility.](#minor-module-expanding-browser-compatibility)
-		- [Minor module: Multiple Language Supports.](#minor-module-multiple-language-supports)
-		- [Minor module: Add Accessibility for Visually Impaired Users.](#minor-module-add-accessibility-for-visually-impaired-users)
-		- [Minor module: Server-Side Rendering (SSR) Integration.](#minor-module-server-side-rendering-ssr-integration)
+- [Minor module: Support on all devices.](#minor-module-support-on-all-devices)
+- [Minor module: Expanding Browser Compatibility.](#minor-module-expanding-browser-compatibility)
+- [Minor module: Multiple Language Supports.](#minor-module-multiple-language-supports)
+- [Minor module: Add Accessibility for Visually Impaired Users.](#minor-module-add-accessibility-for-visually-impaired-users)
+- [Minor module: Server-Side Rendering (SSR) Integration.](#minor-module-server-side-rendering-ssr-integration)
 - [IV.11 Server-Side Pong](#iv11-server-side-pong)
-		- [Major module: Replacing Basic Pong with Server-Side Pong and Implementing an API](#major-module-replacing-basic-pong-with-server-side-pong-and-implementing-an-api)
-		- [Major module: Enabling Pong Gameplay via CLI against Web Users with API Integration](#major-module-enabling-pong-gameplay-via-cli-against-web-users-with-api-integration)
+- [Major module: Replacing Basic Pong with Server-Side Pong and Implementing an API](#major-module-replacing-basic-pong-with-server-side-pong-and-implementing-an-api)
+- [Major module: Enabling Pong Gameplay via CLI against Web Users with API Integration](#major-module-enabling-pong-gameplay-via-cli-against-web-users-with-api-integration)
 
 ## IV.2 Web
 
@@ -160,13 +181,13 @@ These modules enable the integration of advanced web features into your Pong gam
 #### Major module: Use a Framework as backend.
   - In this major module, you are required to utilize a specific web framework for your backend development, and that framework is <font color="#2DC26B">Django</font>. 
 
-> [!INFO]
+> [!NOTE]
 >   You can create a backend without using the constraints of this module by using the default language/framework. However, this module will only be valid if you use the associated constraints.
 
 #### Minor module: Use a front-end framework or toolkit.
   - Your frontend development will utilize the <font color="#2DC26B">Bootstrap</font> <font color="#2DC26B">toolkit</font>. 
 
-> [!INFO]
+> [!NOTE]
 >   You can create a front-end without using the constraints of this module by using the default language/framework. However, this module will only be valid if you use the associated constraints.
 
 #### Minor module: Use a database for the backend -and more.
@@ -259,7 +280,7 @@ These modules serve to introduce data-driven elements to the project, with the m
 - Develop an AI opponent that provides a challenging and engaging gameplay experience for users.
 - The AI must replicate human behavior, meaning that in your AI implementation, you must simulate keyboard input. The constraint here is that the AI can only refresh its view of the game once per second, requiring it to anticipate bounces and other actions.
 
-> [!INFO]
+> [!NOTE]
 > The AI must utilize power-ups if you have chosen to implement the Game customization options module.
 
 - Implement AI logic and decision-making processes that enable the AI player to make intelligent and strategic moves.
