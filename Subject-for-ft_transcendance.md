@@ -21,7 +21,7 @@
 - [Submission and peer-evaluation](#submission-and-peer-evaluation)
 
 # Ressource:
-- [[transcendence_en.subject.pdf]]
+- [Projet ft_transcendance sur intra 42](https://projects.intra.42.fr/projects/ft_transcendence)
 
 # Essential Points
 
