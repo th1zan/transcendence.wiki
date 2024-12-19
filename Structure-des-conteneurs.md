@@ -1,6 +1,6 @@
 ### Structure des Conteneurs
 
-![[thizan-all/1 PROJECTS/42 - Projet/20 - Transcendence/Home 2024-12-12 11.28.46.excalidraw.md#^group=_58JS-x6cuPvzoglon7w_|transc_containers|600.svg]]
+[containers.svg]
 
 **Conteneur Nginx** : 
 
