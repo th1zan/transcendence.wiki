@@ -1,5 +1,5 @@
 # Schema
-![[thizan-all/1 PROJECTS/42 - Projet/20 - Transcendence/Home 2024-12-12 11.28.46.excalidraw.md#^area=ba2knQQ4GeFJ_v2ACzA4z|1200]]
+[[django.svg]]
 
 # Tree
 ## Codeblock avec commentaires
