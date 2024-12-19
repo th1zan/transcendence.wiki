@@ -5,7 +5,47 @@
 - Arnaud [github](https://github.com/ShinIkaris "https://github.com/ShinIkaris") [42](https://profile.intra.42.fr/users/aherman)
 - Thibault [github](https://github.com/th1zan) [42](https://profile.intra.42.fr/users/tsanglar)
 
-# Blackholes
+
+# Modules choisis
+
+| Noms                | Modules                                                                                           |
+|---------------------|---------------------------------------------------------------------------------------------------|
+| **Thibault**        |                                                                                                   |
+| Web                 | Use a Framework as backend.                                                                       |
+| Web                 | Use a database for the backend -and more.                                                         |
+|                     |                                                                                                   |
+| **Maria**           |                                                                                                   |
+| Web                 | Use a front-end framework or toolkit.                                                             |
+| Gameplay            | Game Customization Options.                                                                       |
+|                     |                                                                                                   |
+| **Mélanie**         |                                                                                                   |
+| AI-Algo             | Introduce an AI Opponent.                                                                         |
+|                     |                                                                                                   |
+| **Jannetta**        |                                                                                                   |
+| Cybersecurity       | GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.     |
+| User Management     | Standard user management, authentication, users across tournaments.                               |
+| Cybersecurity (1/2) | Implement Two-Factor Authentication (2FA) and JWT.                                                |
+|                     |                                                                                                   |
+| **Arnaud**          |                                                                                                   |
+| DevOps              | Infrastructure Setup with ELK (Elasticsearch, Logstash, Kibana) for Log Management.               |
+| DevOps              | Monitoring system.                                                                                |
+| Cybersecurity (2/2) | Implement Two-Factor Authentication (2FA) and JWT.                                                |
+|                     |                                                                                                   |
+| **Options**         |                                                                                                   |
+| AI-Algo             | User and Game Stats Dashboards.                                                                   |
+| Web                 | Store the score of a tournament in the Blockchain.                                                |
+| Cybersecurity       | Implement WAF/ModSecurity with Hardened Configuration and HashiCorp Vault for Secrets Management. |
+
+
+
+# Structure du projet
+
+[[containers.svg]]
+
+
+# Planning de projet
+
+## Blackholes
 
 - Jannetta : 26.3.2025 (2 freezes left)
 - Maria : 03.3.2025 (0 freezes left)
@@ -13,24 +53,11 @@
 - Arnaud 31.03.2024 (? freezes left)
 - Thibault: 03.3.2025 (2 freezes left)
 
+## Calendrier
 [[Organisation_transcend.excalidraw.svg]]
 
-# Meetings
 
-- 17.12.2024:
-	- [Choix des modules: Google spreadsheet](https://docs.google.com/spreadsheets/d/1wkyse928wcDQ-JB9RtSdIphu6A4kANm_1HhMxhcqTxw/edit?gid=0#gid=0)
-	- Meeting: le lundi ? chaque semaine ? plus ou moins souvent ?
-	- Qui aime travailler comment (à l'école/home, seul/en équipe)
-	- Planning : on vise quelle date de fin de projet?
-	- Github: une branche main et chacun sa branche pour dev ? La branche main est le plus clean possible ?
-	- Code: commentaire
-
-# 
-
-
-# Planning de projet
-
-(Pas de planning)
+## Gantt
 ```mermaid
 gantt
     title Planning de Projet
@@ -56,37 +83,23 @@ gantt
     section Mars 2024
     Semaine 10 : 2024-03-04, 7d
 ```
+# Meetings
 
-# Modules
+## 6.12.2024:
 
-| Thème            | Sujet                                                                                                 | Majeur(M) / Mineur(m) |
-| ---------------- | ----------------------------------------------------------------------------------------------------- | --------------------- |
-| Web              | **Use a Framework as backend.**                                                                       | **M**                 |
-| Web              | Use a front-end framework or toolkit.                                                                 | m                     |
-| Web              | Use a database for the backend -and more.                                                             | m                     |
-| Web              | **Store the score of a tournament in the Blockchain.**                                                | **M**                 |
-| User Management  | **Standard user management, authentication, users across tournaments.**                               | **M**                 |
-| User Management  | **Implementing a remote authentication.**                                                             | **M**                 |
-| Gameplay         | **Remote players**                                                                                    | **M**                 |
-| Gameplay         | **Multiple players**                                                                                  | **M**                 |
-| Gameplay         | **Add Another Game with User History and Matchmaking.**                                               | **M**                 |
-| Gameplay         | Game Customization Options.                                                                           | m                     |
-| Gameplay         | **Live Chat.**                                                                                        | **M**                 |
-| AI-Algo          | **Introduce an AI Opponent.**                                                                         | **M**                 |
-| AI-Algo          | User and Game Stats Dashboards.                                                                       | m                     |
-| Cybersecurity    | **Implement WAF/ModSecurity with Hardened Configuration and HashiCorp Vault for Secrets Management.** | **M**                 |
-| Cybersecurity    | GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion.         | m                     |
-| Cybersecurity    | **Implement Two-Factor Authentication (2FA) and JWT.**                                                | **M**                 |
-| DevOps           | **Infrastructure Setup with ELK (Elasticsearch, Logstash, Kibana) for Log Management.**               | **M**                 |
-| DevOps           | Monitoring system.                                                                                    | m                     |
-| DevOps           | **Designing the Backend as Microservices.**                                                           | **M**                 |
-| Gaming           | **Add Another Game with User History and Matchmaking.**                                               | **M**                 |
-| Gaming           | Game Customization Options.                                                                           | m                     |
-| Graphics         | **Implementing Advanced 3D Techniques**                                                               | **M**                 |
-| Accessibility    | Support on all devices.                                                                               | m                     |
-| Accessibility    | Expanding Browser Compatibility.                                                                      | m                     |
-| Accessibility    | Multiple Language Supports.                                                                           | m                     |
-| Accessibility    | Add Accessibility for Visually Impaired Users.                                                        | m                     |
-| Accessibility    | Server-Side Rendering (SSR) Integration.                                                              | m                     |
-| Server-Side Pong | **Replacing Basic Pong with Server-Side Pong and Implementing an API**                                | **M**                 |
-| Server-Side Pong | **Enabling Pong Gameplay via CLI against Web Users with API Integration**                             | **M**                 |
+## 17.12.2024:
+
+**Organisation** 
+	- [Choix des modules: Google spreadsheet](https://docs.google.com/spreadsheets/d/1wkyse928wcDQ-JB9RtSdIphu6A4kANm_1HhMxhcqTxw/edit?gid=0#gid=0)
+	- La répartition des modules convient ?
+	- Meeting: le lundi ? chaque semaine ? plus ou moins souvent ?
+	- Qui aime travailler comment (à l'école/home, seul/en équipe)
+	- Planning, on vise quelle date de fin de projet? Le plus à la bourre c'est Maria .
+	- Github: une branche main et chacun sa branche pour dev ? La branche main est le plus clean possible ?
+	- Code: commentaire
+
+**Projet**
+	- Structure du projet. Pas de connexion à distance , on reste en "local" Sur le browser.
+	- Les interfaces , qui a besoin de quelles données (important dès le début). Arnaud a besoins des logs ? De docker ? Maria a besoin de l'accès à la DB pour les users et les stats , comment , un API avec JS ? L'IA est chargé dans le browser ou interaction avec le serveur ?
+	- Qui a pas compris son sujet ? 
+
